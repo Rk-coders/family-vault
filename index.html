@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Vault Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3><i class="fa-solid fa-house-user"></i> Family Vault</h3>
+            <button id="toggle-btn" class="toggle-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
+            <li><a href="ghar-kharcha.html"><i class="fa-solid fa-wallet"></i> Ghar-Kharcha</a></li>
+            <li><a href="entertainment.html"><i class="fa-solid fa-film"></i> Entertainment</a></li>
+            <li><a href="personal-data.html"><i class="fa-solid fa-folder-open"></i> Personal Data</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <header class="top-header">
+            <h2>Welcome Back, Ritik</h2>
+            <p id="current-date"></p>
+        </header>
+
+        <section class="dashboard-cards">
+            <div class="card income-card">
+                <div class="card-icon"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+                <div class="card-info">
+                    <h3>Total Income</h3>
+                    <p id="total-income">₹0.00</p>
+                </div>
+            </div>
+
+            <div class="card expense-card">
+                <div class="card-icon"><i class="fa-solid fa-money-bill-transfer"></i></div>
+                <div class="card-info">
+                    <h3>Total Expenses</h3>
+                    <p id="total-expense">₹0.00</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
